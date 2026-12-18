@@ -1,0 +1,15 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+shap
+plotly
+streamlit
+ucimlrepo
+imbalanced-learn
+fairlearn
+joblib
+jupyter
